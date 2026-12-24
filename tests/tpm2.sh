@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Copyright (C) 2018-2019 IBM Corporation
 # Copyright (C) 2019,2021 Red Hat, Inc.

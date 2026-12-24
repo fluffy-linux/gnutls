@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # ./scan-gnutls.sh > gnutls-ciphers.js
 
 echo 'var gnutls_ciphersuites = {'

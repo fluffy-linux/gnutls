@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Copyright (C) 2017 Nikos Mavrogiannopoulos
 #

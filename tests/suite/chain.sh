@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Copyright (C) 2004-2012 Free Software Foundation, Inc.
 #

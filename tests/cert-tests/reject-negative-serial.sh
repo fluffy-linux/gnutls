@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Copyright (C) 2023 Elias Gustafsson
 #

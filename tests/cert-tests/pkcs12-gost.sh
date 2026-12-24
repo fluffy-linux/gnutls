@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Copyright (C) 2018 Dmitry Eremin-Solenikov
 # Copyright (C) 2016 Red Hat, Inc.

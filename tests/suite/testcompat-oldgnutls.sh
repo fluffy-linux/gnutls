@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 # Copyright (c) 2010-2016, Free Software Foundation, Inc.
 # Copyright (c) 2012-2018, Nikos Mavrogiannopoulos

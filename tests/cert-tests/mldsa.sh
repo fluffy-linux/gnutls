@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Copyright (C) 2021 Free Software Foundation, Inc.
 # Copyright (C) 2024 Red Hat, Inc.

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 : ${CERTTOOL=../../../src/certtool${EXEEXT}}
 OUTPUT=out
